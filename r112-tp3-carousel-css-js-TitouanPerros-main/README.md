@@ -28,7 +28,7 @@ Les `____` sont à remplacer par les termes corrects.
 Trouvez l'élément de classe CSS `carousel__container` :
 
 ```js
-carousel = document.querySelector("carousel__container");
+carousel = document.querySelector(".carousel__container");
 ```
 
 Doit afficher dans la console :
@@ -57,6 +57,7 @@ Et :
 
 ```js
 carousel.scrollBy({ left: -260, behavior: "smooth" });
+
 ```
 
 Scroll vers la droite (scroll **moins**)
@@ -68,7 +69,7 @@ Scroll vers la droite (scroll **moins**)
 Trouvez l'élément de classe CSS `carousel__button--prev` :
 
 ```js
-prevButton = __________________;
+prevButton = document.querySelector(".carousel__button--prev");
 ```
 
 Doit afficher dans la console :
@@ -85,7 +86,7 @@ Doit afficher dans la console :
 Trouvez l'élément de classe CSS `carousel__button--next` :
 
 ```js
-nextButton = _______________________;
+nextButton = document.querySelector(".carousel__button--next");
 ```
 
 Doit afficher dans la console :
